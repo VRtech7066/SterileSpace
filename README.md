@@ -82,10 +82,10 @@ Click a part to select it, drag to rotate.
 | Category | Models |
 |---|---|
 | **Wonders (11)** | Turtle Tower, Eiffel Tower, Statue of Liberty, Burj Khalifa, Great Pyramid, Colosseum, Leaning Tower of Pisa, Taj Mahal, Big Ben, Christ the Redeemer, Sydney Opera House |
-| **Anatomy (10)** | Brain, beating Heart, Kidney, breathing Lungs, Eye, Ear |
-| **Biology (2)** | DNA double helix that unzips, Animal cell, Cross Section of leaf |
+| **Anatomy (6)** | Brain, beating Heart, Kidney, breathing Lungs, Eye, Ear |
+| **Biology (3)** | DNA double helix that unzips, Animal cell, Cross Section of leaf |
 | **Engines (4)** | Inline-4, Supercharged HEMI V8, Turbofan jet, 9-cylinder radial |
-| **Machines (2)** | Mechanical wristwatch, EV battery pack (280 cells, busbars, cooling, BMS), Arc Reactor |
+| **Machines (3)** | Mechanical wristwatch, EV battery pack (280 cells, busbars, cooling, BMS), Arc Reactor |
 
 ## Gesture sensitivity
 
